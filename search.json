@@ -116,6 +116,6 @@
     "href": "software.html#tidystata",
     "title": "Software",
     "section": "tidystata",
-    "text": "tidystata\n\nThis R package (formerly statart) combines Stata-inspired features with tidyverse-style operations for exploring and preparing data:\n\ntab() and fre() return frequency tables as data frames.\nsumm() and tabstat() return summary statistics.\ncodebook(), variables(), misstable(), and pwcorr() inspect variables, missing values, and correlations.\nisid(), assert(), and s_merge() check keys and merge data.\nRow calculations, std(), as_dummy(), panel lags, and binning help prepare variables.\nfindit() gives the R equivalent of a Stata command.\n\nComing from Stata? See Coming from Stata. Install the development version with pak::pak(\"socimh/tidystata\")."
+    "text": "tidystata\n\nNow available on CRAN, this R package combines Stata-inspired features with tidyverse-style operations for exploring and preparing data:\n\ntab() and fre() return frequency tables as data frames.\nsumm() and tabstat() return summary statistics.\ncodebook(), variables(), misstable(), and pwcorr() inspect variables, missing values, and correlations.\nisid(), assert(), and s_merge() check keys and merge data.\nRow calculations, std(), as_dummy(), panel lags, and binning help prepare variables.\nfindit() gives the R equivalent of a Stata command.\n\nComing from Stata? See Coming from Stata. Install the CRAN release with install.packages(\"tidystata\")."
   }
 ]

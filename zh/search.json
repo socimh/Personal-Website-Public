@@ -116,6 +116,6 @@
     "href": "software.html#tidystata",
     "title": "软件",
     "section": "tidystata",
-    "text": "tidystata\n\n这个 R 包（原名 statart）将借鉴 Stata 的功能与 tidyverse 风格的操作相结合，用于探索和整理数据：\n\ntab() 和 fre() 以数据框形式返回频数表。\nsumm() 和 tabstat() 返回描述性统计量。\ncodebook()、variables()、misstable() 和 pwcorr() 用于查看变量、缺失值和相关系数。\nisid()、assert() 和 s_merge() 用于检查主键和合并数据。\n按行运算、std()、as_dummy()、面板滞后和分组等函数用于整理变量。\nfindit() 给出与 Stata 命令对应的 R 写法。\n\n熟悉 Stata？请阅读从 Stata 到 R。安装开发版：pak::pak(\"socimh/tidystata\")。"
+    "text": "tidystata\n\n这个 R 包已在 CRAN 发布，将借鉴 Stata 的功能与 tidyverse 风格的操作相结合，用于探索和整理数据：\n\ntab() 和 fre() 以数据框形式返回频数表。\nsumm() 和 tabstat() 返回描述性统计量。\ncodebook()、variables()、misstable() 和 pwcorr() 用于查看变量、缺失值和相关系数。\nisid()、assert() 和 s_merge() 用于检查主键和合并数据。\n按行运算、std()、as_dummy()、面板滞后和分组等函数用于整理变量。\nfindit() 给出与 Stata 命令对应的 R 写法。\n\n熟悉 Stata？请阅读从 Stata 到 R。安装 CRAN 正式版：install.packages(\"tidystata\")。"
   }
 ]
